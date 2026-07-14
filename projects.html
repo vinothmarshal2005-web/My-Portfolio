@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects — Vinoth Marshal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site">
+  <nav class="nav">
+    <a href="index.html" class="brand">Vinoth<span>.</span>Marshal</a>
+    <button class="nav-toggle" aria-label="Toggle menu">Menu</button>
+    <ul>
+      <li><a href="index.html" class="link">Home</a></li>
+      <li><a href="about.html" class="link">About</a></li>
+      <li><a href="projects.html" class="link active">Projects</a></li>
+      <li><a href="contact.html" class="link">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section style="padding-top:64px; padding-bottom:24px;">
+    <div class="wrap">
+      <p class="eyebrow">Projects</p>
+      <h2 style="font-family:var(--display); font-size:clamp(2rem,4vw,2.8rem); font-weight:600; margin:16px 0 20px;">
+        Three problems, three different kinds of data
+      </h2>
+      <p class="lede" style="max-width:60ch;">
+        Medical scans, legal text, and live events don't behave the same
+        way — each one taught me something different about getting a model
+        (or a plan) to hold up outside the notebook.
+      </p>
+    </div>
+  </section>
+
+  <section class="tight">
+    <div class="wrap">
+
+      <div class="project">
+        <div class="meta">
+          <div class="domain">ML · Healthcare · Vision</div>
+        </div>
+        <div>
+          <h3>Alzheimer's Disease Detection</h3>
+          <p>
+            A CNN-based classifier trained on MRI scans to identify markers
+            of Alzheimer's disease. Built the preprocessing and
+            augmentation pipeline to help the model generalize across scan
+            variation, then validated it with accuracy, precision, recall,
+            F1-score and confusion-matrix analysis rather than accuracy
+            alone.
+          </p>
+          <span class="result">94% accuracy — binary classification · 96% accuracy — multi-class disease staging</span>
+          <div class="stack">
+            <span class="pill teal">Python</span>
+            <span class="pill teal">TensorFlow</span>
+            <span class="pill teal">Keras</span>
+            <span class="pill">Image preprocessing</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="project">
+        <div class="meta">
+          <div class="domain">NLP · LLMs · Legal tech</div>
+        </div>
+        <div>
+          <h3>AI in the Legal Domain</h3>
+          <p>
+            Fine-tuned a domain-specific language model for legal
+            documents, aimed at summarization, classification and judgment
+            prediction. Built preprocessing pipelines to keep large volumes
+            of case files efficient to run through, and deployed a
+            prototype that helps legal professionals move through document
+            analysis faster.
+          </p>
+          <span class="result">Prototype deployed — end-to-end case-file pipeline</span>
+          <div class="stack">
+            <span class="pill teal">Fine-tuning</span>
+            <span class="pill teal">Summarization</span>
+            <span class="pill">Classification</span>
+            <span class="pill">Data pipelines</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="project">
+        <div class="meta">
+          <div class="domain">Ops · Web collaboration</div>
+        </div>
+        <div>
+          <h3>Ravora Events</h3>
+          <p>
+            Planned and ran cultural and technical events end-to-end —
+            scheduling, participant engagement, and on-the-ground
+            execution — while working alongside developers on the event
+            website and online promotion.
+          </p>
+          <span class="result">Full event lifecycle — planning through live execution</span>
+          <div class="stack">
+            <span class="pill amber">Event planning</span>
+            <span class="pill amber">Coordination</span>
+            <span class="pill">Web collaboration</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="tight">
+    <div class="wrap">
+      <div class="card" style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:20px;">
+        <div>
+          <p class="eyebrow">Beyond these three</p>
+          <p style="margin:10px 0 0; color:var(--text-dim); max-width:50ch;">
+            Video editing, cinematography and school-event leadership round
+            out the rest of the work — see the Contact page for that side
+            of things.
+          </p>
+        </div>
+        <a href="contact.html" class="btn btn-ghost">See more</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap footer-row">
+    <span class="copy">© 2026 Vinoth Marshal — Trichy, Tamil Nadu</span>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
